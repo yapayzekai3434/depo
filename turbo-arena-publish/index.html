@@ -211,7 +211,7 @@ function setVehicleDamage(model, damage){
   if(!model?.userData) return;
   model.userData.damage=damage;
   const body=model.userData.bodyMaterial;
-  if(body){ body.color.set(damage>65?'#777b80':damage>30?'#b27b63':model.userData.originalColor); body.needsUpdate=true; }
+  if(body){ body.color.set(damage>65?'#777b80':damage>30?'#b27b63':'#ffffff'); body.needsUpdate=true; }
   model.traverse(o=>{ if(o.isMesh && o.material && o.material.emissive){o.material.emissive.setHex(damage>70?0x221008:0x000000);} });
 }
 
@@ -260,12 +260,12 @@ function addBuilding(parent,x,z,w,d,h,color){
 }
 function setTheme(scene,theme){
   const themes={
-    'neon-city':{sky:'#162c46',fog:'#1a3147',ground:'#2b3a42',road:'#26303c',edge:'#ff9e38',accent:'#32dfff'},
-    'desert-canyon':{sky:'#d17a48',fog:'#d58a56',ground:'#b47a46',road:'#51443c',edge:'#f5c34b',accent:'#ff6d3c'},
+    'neon-city':{sky:'#75c4f6',fog:'#d4ebfa',ground:'#718b7b',road:'#485563',edge:'#ff9e38',accent:'#32dfff'},
+    'desert-canyon':{sky:'#79c6f5',fog:'#e5eaf0',ground:'#b47a46',road:'#51443c',edge:'#f5c34b',accent:'#ff6d3c'},
     'ice-mountains':{sky:'#9ec9e5',fog:'#b8d6e7',ground:'#b4cbd8',road:'#485d70',edge:'#e5f7ff',accent:'#52d6ff'},
     'sky-islands':{sky:'#4c8fc6',fog:'#76acd0',ground:'#5d9c73',road:'#4b586a',edge:'#e4f4ff',accent:'#ffcb4d'}
   };
-  const t=themes[theme]||themes['neon-city'];scene.background=new THREE.Color(t.sky);scene.fog=new THREE.Fog(t.fog,180,520);return t;
+  const t=themes[theme]||themes['neon-city'];scene.background=new THREE.Color('#79c6f5');scene.fog=new THREE.Fog('#d4ebfa',180,520);return t;
 }
 
 function createRaceWorld(scene,track,root){
@@ -309,12 +309,12 @@ function createRaceWorld(scene,track,root){
   }
   // Track-side guard rails.
   for(let i=0;i<120;i+=2){const t=i/120,p=curve.getPointAt(t),tan=curve.getTangentAt(t),n=new THREE.Vector3(-tan.z,0,tan.x).normalize();for(const s of [-1,1])addBox(group,.45,1.1,2.4,'#d7e0e8',p.x+n.x*s*10,.65,p.z+n.z*s*10,Math.atan2(tan.x,-tan.z));}
-  const startTangent=curve.getTangentAt(0);
+  const startTangent=curve.getTangentAt(.015);
   return {group,curve,ramps,powerups,rings,props,track,theme,startPosition:curve.getPointAt(.015),startYaw:Math.atan2(-startTangent.x,-startTangent.z),length:curve.getLength(),roadWidth:18};
 }
 
 function createOpenWorld(scene,root){
-  scene.background=new THREE.Color('#72a9d3');scene.fog=new THREE.Fog('#86b7d8',260,760);
+  scene.background=new THREE.Color('#79c6f5');scene.fog=new THREE.Fog('#d4ebfa',260,760);
   const group=new THREE.Group();scene.add(group);
   const ground=new THREE.Mesh(new THREE.PlaneGeometry(900,900),mat('#6c9a5a'));ground.rotation.x=-Math.PI/2;ground.position.y=-.2;ground.receiveShadow=true;group.add(ground);
   // Seven readable region zones; color blocks and props distinguish each biome.
@@ -428,12 +428,12 @@ class TurboGame{
     this.renderer=new THREE.WebGLRenderer({canvas,antialias:false,alpha:false,powerPreference:'high-performance'});
     this.renderer.setPixelRatio(1);this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=THREE.PCFShadowMap;
     this.renderer.outputColorSpace=THREE.SRGBColorSpace;this.renderer.toneMapping=THREE.NoToneMapping;
-    this.scene.add(new THREE.HemisphereLight(0xc9eaff,0x29303a,2.0));
-    const sun=new THREE.DirectionalLight(0xfff2d6,2.5);sun.position.set(-80,130,70);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-180;sun.shadow.camera.right=180;sun.shadow.camera.top=180;sun.shadow.camera.bottom=-180;this.scene.add(sun);
+    this.scene.add(new THREE.HemisphereLight(0xe5f5ff,0xbfc8b6,2.35));
+    const sun=new THREE.DirectionalLight(0xfff7e5,2.7);sun.position.set(-80,130,70);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-180;sun.shadow.camera.right=180;sun.shadow.camera.top=180;sun.shadow.camera.bottom=-180;this.scene.add(sun);
     this.clock=new THREE.Clock();this.worldGroup=null;this.player=null;this.ai=[];this.traffic=[];this.traps=[];this.pickups=[];this.rings=[];this.activeRamps=[];this.openProps=[];this.challengeMarkers=[];this.mode='menu';this.screen='home';this.paused=false;this.running=true;this.data=null;this.profile=null;this.selectedVehicleId='speed_1_1';this.track=null;this.trackState=null;this.openWorldState=null;this.hangarModel=null;this.lastResult=null;this.keys=new Set();this.touch={};this.raceTime=0;this.raceDuration=0;this.trapCooldown=0;this.shieldTimer=0;this.flightEnergy=100;this.challenge=null;this.lastChallengeToast=0;this.soundOn=true;this.musicOn=false;this.audio=new TurboAudio();this._resize=()=>this.resize();
     window.addEventListener('resize',this._resize);window.addEventListener('orientationchange',this._resize);
     window.addEventListener('keydown',e=>{this.keys.add(e.code);if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();if(e.code==='Escape')this.togglePause();if(e.code==='KeyE')this.touch.trapPressed=true;if(e.code==='KeyQ')this.touch.shieldPressed=true;if(e.code==='Space')this.touch.trickPressed=true;},{passive:false});
-    window.addEventListener('keyup',e=>this.keys.delete(e.code));
+    window.addEventListener('keyup',e=>this.keys.delete(e.code));window.addEventListener('blur',()=>{this.keys.clear();this.touch={};});
     this.resize();this.animate();
   }
   loadData(){
@@ -599,13 +599,12 @@ class TurboGame{
     const p=this.player;if(!p)return;
     const accel=this.control('accelerate'),brake=this.control('brake'),left=this.control('left'),right=this.control('right'),drift=this.control('drift'),nitro=this.control('nitro');
     const steer=(right?1:0)-(left?1:0);const maxSpeed=17+p.stats.maximum_speed*.39+(p.specialTimer>0?12:0);const accelRate=9+p.stats.acceleration*.19+(p.specialTimer>0?5:0);
-    if(accel)p.speed+=accelRate*dt;else p.speed-=Math.sign(p.speed)*3.1*dt;
-    if(brake)p.speed-=Math.sign(p.speed)*(13+p.stats.braking*.12)*dt;
+    if(brake){p.speed=Math.max(0,p.speed-(13+p.stats.braking*.12)*dt);}else if(accel){p.speed=Math.max(0,p.speed)+accelRate*dt;}else{p.speed=Math.max(0,p.speed-3.1*dt);}
     const damageFactor=1-(p.damage.engine||0)*.0032-(p.damage.tires||0)*.001;
     const offroadFactor=p.offroad>0?0.65:1;
-    const boosted=nitro&&p.nitro>0&&p.speed>2;
+    const boosted=nitro&&!brake&&p.nitro>0&&p.speed>2;
     if(boosted){p.speed+=19*dt;p.nitro=Math.max(0,p.nitro-25*dt);}else p.nitro=Math.min(100,p.nitro+5.5*dt);
-    p.speed=clamp(p.speed,-8,maxSpeed*damageFactor*offroadFactor+(boosted?12:0));
+    p.speed=clamp(p.speed,0,Math.max(0,maxSpeed*damageFactor*offroadFactor+(boosted?12:0)));
     const speedRatio=clamp(Math.abs(p.speed)/Math.max(1,maxSpeed),0,1.2);
     const turnRate=(.55+speedRatio*1.45)*(drift?1.55+(p.driftBoost>0?.55:0):1)*(1-(p.damage.tires||0)*.002);
     p.yaw-=steer*turnRate*dt*(p.speed>=0?1:-1);
