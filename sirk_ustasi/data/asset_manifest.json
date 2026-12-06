@@ -1,0 +1,605 @@
+{
+  "version": "0.2",
+  "assets": [
+    {
+      "path": "assets/audio/acrobat.wav",
+      "bytes": 8864,
+      "sha256": "f76b013552722929a9ae92d31aef304c7b64bc52d74acb6e74db68ae663b38ae",
+      "source": "v0.2 locally synthesized effect"
+    },
+    {
+      "path": "assets/audio/checkpoint.wav",
+      "bytes": 12392,
+      "sha256": "e4d047fc3b0f56f2ddeaf06d773b653c69d7eb018de0857fd78d91473c8e074d",
+      "source": "v0.2 locally synthesized effect"
+    },
+    {
+      "path": "assets/audio/click.wav",
+      "bytes": 3130,
+      "sha256": "90df7a4ddc6a43f1bdd08c758788cc384ba9fcdf9e9eb20a855a37014f6949b0",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/correct.wav",
+      "bytes": 14156,
+      "sha256": "b0e3ed249e12e3a35f58e7469fb9552de99105bb1eede8834a50a4b3ceff6536",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/hit.wav",
+      "bytes": 10628,
+      "sha256": "8441aefc5116b15c054328d380360078698f75100146be0eb700c75b8e45c4ca",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/jump.wav",
+      "bytes": 7540,
+      "sha256": "732841752367bab6760b81018f52df5a8d208acf33aca9e74ce85a3d222039b1",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/land.wav",
+      "bytes": 4454,
+      "sha256": "e3098780fb35fc5463909a39c4afbb94610a7474b07e52217d4f49bab3d99e3e",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/portal.wav",
+      "bytes": 16802,
+      "sha256": "e9d69f2b0727e02ccedcf260bf3964d1f905f69dac0f2b8714c083fa64ef346a",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/spring.wav",
+      "bytes": 11068,
+      "sha256": "166e7da32a58a7b256ede9d5c2f1de70d34089db2127f77a1a824aee8722aabc",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/star.wav",
+      "bytes": 8864,
+      "sha256": "d6485c0b61747db8cabecbf103c2cf6a7946d07b612c640775ed4df89b39cda0",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/step.wav",
+      "bytes": 2690,
+      "sha256": "e65f70d2d3921f30fd5050722c0955641e51249707afb4ad19645a2104aae31e",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/win.wav",
+      "bytes": 24298,
+      "sha256": "de95738d3a5851b243d4f08fb13639cd5ef0051fd79ff1abae90e453e46afa21",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/audio/wrong.wav",
+      "bytes": 11950,
+      "sha256": "06ef7ad7692cd67454fefbbb9cff3b6fb3e4aed30ce893d4d8b3e049e6e01f27",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world0.webp",
+      "bytes": 41134,
+      "sha256": "001959706cdddd84df81863e5f930a7364f66efc3857c72557161f55443d1047",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world1.webp",
+      "bytes": 37962,
+      "sha256": "895c4cc538148721999fa59d08a30e5420df7a3e8aacd38f6f4c26363abe2675",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world2.webp",
+      "bytes": 42040,
+      "sha256": "31091dc8929cb3f137490e6c1a5b52c47c3d782c84f3620ef2b4f72516f53b3e",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world3.webp",
+      "bytes": 47846,
+      "sha256": "6cb817b8680261b006bf7bc1e6fa8853896870ebd56292e8c286082a0ecd9a69",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world4.webp",
+      "bytes": 53588,
+      "sha256": "70b193711bf02e631cfcda70bdb32f79da9acfd760b85a0cedf01c65477d9292",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world5.webp",
+      "bytes": 30362,
+      "sha256": "d23f8ae874693bc899e5e19b39662bf0f654be863b576d334c179e148f878c6e",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world6.webp",
+      "bytes": 44344,
+      "sha256": "7c979960302100da9f2d8b8215f69c6ecab36d6f81e68114f46ea059f0f2c383",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/backgrounds/world7.webp",
+      "bytes": 32090,
+      "sha256": "3f168a8422e428b4031628bfdbffd620afed9704ccec250c09c523ea4df3e0b7",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/ball.png",
+      "bytes": 3834,
+      "sha256": "205069fd9d6f2be81fefd77fee94e01ccc1c84a197e2a2e70415e1b095d610f1",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/barrel.png",
+      "bytes": 4105,
+      "sha256": "777498a820cb1775abdcea0c476e6ed26ac64bacad4e7bbc932d29f0e5319386",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/bear.png",
+      "bytes": 5462,
+      "sha256": "56cd86904aacdb5acfaf157ca226702b43f00db0cc1216ba0861ce9463185c7c",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/bear0.png",
+      "bytes": 26022,
+      "sha256": "92f1ff40faf55052eb428d0c068559bb6d1af48c325db81a129396637d4b5c58",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/bear1.png",
+      "bytes": 25007,
+      "sha256": "a36ec82b61f10b297b52edff90cf34a1a7808b5332275f78e4c40de3cc672009",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/bear2.png",
+      "bytes": 23778,
+      "sha256": "8c3b59a3cda82cd0c2ae2f5ec9529d264fe0c64f13afa6ae7b3b918ef353ae3c",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/bear3.png",
+      "bytes": 25467,
+      "sha256": "d04eec53eb35cb23eac5b29fc472e35ece907098b2b6ab9d179cb5a6b9107390",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/bird.png",
+      "bytes": 4632,
+      "sha256": "bc0093e86ea86d756959f6a504a92fb29198f816a2df965f49efb4d5e7c93dc7",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/bird0.png",
+      "bytes": 19947,
+      "sha256": "432d9a5b5c36a9d6f6073d6d83a9daf167dc5353d5d52dfa45550462ee9f0885",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/bird1.png",
+      "bytes": 20294,
+      "sha256": "cbe890e241407053b468742ae8ce2e4189f2b33e224a1eaa5f5b7624ae0becb9",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/bird2.png",
+      "bytes": 25165,
+      "sha256": "f21ad90e10dae3472c71a33b0be459f0ce8c58a639d543343cae12de6e88ef00",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/bird3.png",
+      "bytes": 20339,
+      "sha256": "a7d0ae3760f9bd000cce39816e81e9f91ae07f48d700963c87d01636e76fc0d1",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/burst.png",
+      "bytes": 3388,
+      "sha256": "41b8b8befb1bcfac6098a3eb34bd91dfab29bc3a98d7e46cc4bd137e4455d68e",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/carrot.png",
+      "bytes": 1682,
+      "sha256": "398575bfe1e6066413b5b90c2187208c1a51f838eb68e6a6154e7ee159e7c378",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/clock.png",
+      "bytes": 1866,
+      "sha256": "b728086a63ad4c30d8980690e6fa9eaa3cb182c67e8870531dbb3112640608f1",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/cloud.png",
+      "bytes": 3488,
+      "sha256": "cf572dc24fd837eb117b5640bea572c8eb3d69efe96f9ebfae678df5a7aa7db5",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/clown.png",
+      "bytes": 5518,
+      "sha256": "b05ee68423026312e19c8ae1ec8e8fe49411091bc366485fd80320d55aeaa65c",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/clown0.png",
+      "bytes": 27166,
+      "sha256": "ea04d7989141a9fee454018fb774a7ed552d506c287db7ebf80e77c0afbcfa95",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/clown1.png",
+      "bytes": 27364,
+      "sha256": "34a0bf6f41a88d28bad04deace6531ba1e58b9b9d28ad9d723b5e217acd68979",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/clown2.png",
+      "bytes": 26045,
+      "sha256": "43de22f194e7f7dcbf6ea7f0f4f54f3762e531836c2fb892442c35e0d11c9c21",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/clown3.png",
+      "bytes": 26279,
+      "sha256": "9de8f06521ee78f9424285af960d3d555003aaddd1332326580d145443144c76",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/coin.png",
+      "bytes": 1575,
+      "sha256": "0b4fdc788bfeb2e724a3a98bbf17835bf4577b3a75feb3c381ec61a40769665c",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/elephant0.png",
+      "bytes": 5102,
+      "sha256": "87e38b05be78aba890988d99b97101bc36ea2f29843594dde4bec9bf62f99d91",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/elephant1.png",
+      "bytes": 4418,
+      "sha256": "cbcc68f38ff6a602745a5ecb0f4fd806eb35c0fdb663a3031a7a8a0c5d161876",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/elephant2.png",
+      "bytes": 4053,
+      "sha256": "861afbaa64c95bcec0ab96401b400192bed1db9600fa34c4cee15054c90df357",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/elephant3.png",
+      "bytes": 3998,
+      "sha256": "7010d25639aef5a6a8fb3192a8952b40e21df42a2d3b9f96db8dea68b8692333",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/gear.png",
+      "bytes": 5256,
+      "sha256": "c2f72a25ade44cda6ec2426675f4cd3ee04bade2a2ece163a312df897a4d5b92",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/heart.png",
+      "bytes": 2091,
+      "sha256": "a1f911cdf4e1b4611df74a5bab9d8e272a2f26491417f38877699419a92918b0",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero00.png",
+      "bytes": 18101,
+      "sha256": "1b4b94f0bbae52277b03dfc0b7b47ab5ebcdc70a9b00f5d56bd236d7135186c4",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero01.png",
+      "bytes": 18250,
+      "sha256": "4d6120f9bc1f043464e5f60b2a06739789647e427b05f188b6b466bbad023ea0",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero02.png",
+      "bytes": 18266,
+      "sha256": "86273907a73086c0ef374dedabdfd64e70258408d9b87c27e14ae1779d6c43cb",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero03.png",
+      "bytes": 17978,
+      "sha256": "3fc54726ff8db37db6631900e73b354cfcee2bd1e17e09af32d59f66f5241cd9",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero04.png",
+      "bytes": 20793,
+      "sha256": "39d47bde6b08ead3d4ee9fb47fe9a5614981ed9d52a379b5124871898f30c5cb",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero05.png",
+      "bytes": 20654,
+      "sha256": "f4defdc9cc310343ed62ac1d6da265f9ed4f58b73360a5a4bd548441b2a8ebcb",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero06.png",
+      "bytes": 20080,
+      "sha256": "c0f0e21c6e94d94ad4351d1b76d24a569125d9cd2f9cc80d0ed3c0335e4ef331",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero07.png",
+      "bytes": 20380,
+      "sha256": "deb5e715b7b261f029ac7023d8ea870be344fff4ffeb285d84dd193f98526a36",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero08.png",
+      "bytes": 22029,
+      "sha256": "12666e57421377a75d5db1c882d95cf42eb8a25daaba64c9323f15c033622c22",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero09.png",
+      "bytes": 19105,
+      "sha256": "afcf90e5bb65ce3e1950ede9bde29854e6d9326a333a729d4af2743aa1ce7eaf",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero10.png",
+      "bytes": 18804,
+      "sha256": "804775b9d0b61119820fbea357e560d018a3855b4ddea6f9b9476fef5f816206",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero11.png",
+      "bytes": 17389,
+      "sha256": "32a7648cd920c6f8390a22452ddc67138ede022af5683bd12389e26fb799f244",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero12.png",
+      "bytes": 18697,
+      "sha256": "cc6ce61c3711d50c948a57e5a1c51706f2e4bf2306468dd30af8456e038b47df",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero13.png",
+      "bytes": 13668,
+      "sha256": "8bb7db2847bec893f12303f8b1448dcd3e3ce1b7287bf94829ec6731312d5ad1",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero14.png",
+      "bytes": 20367,
+      "sha256": "585cad0499af4885879523603bc29eacc415cff70cfa06565dcee540fca2c4ee",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/hero15.png",
+      "bytes": 18410,
+      "sha256": "961da70a5240bc19260e33334347062cb4b0cbc458b6c1a36e11397aa301a615",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/horse0.png",
+      "bytes": 3865,
+      "sha256": "d8460acb0be00512decde96a84e3076bd90b0761b0fa2c54f17be67412ee8662",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/horse1.png",
+      "bytes": 3760,
+      "sha256": "b509a04b5bb5444964e781af7ed0b23f871a0463523a0be2af061a0aae90ffb8",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/horse2.png",
+      "bytes": 3585,
+      "sha256": "785677cff80b6c5c9922afc917d8411a1e82c1588da0b352c59ff70c60757615",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/horse3.png",
+      "bytes": 3540,
+      "sha256": "1ff4e10987f95fc71743a64ada166f333183bfbb5ff5218c7d8ba97a1c0e68fd",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/key.png",
+      "bytes": 1900,
+      "sha256": "8015a186a0c4cb95bdec2a5edef5e55e8dd9dfb1f9a41ff841b489a64172ab66",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/lion0.png",
+      "bytes": 3855,
+      "sha256": "8bcda4d4b63781e3eeb23f672f444ccd8a5fae5e69b3ad4c5f026d48d7ffffcf",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/lion1.png",
+      "bytes": 3193,
+      "sha256": "67021578201ca1dfc1fa934552b83cff9a24ed0a24542e35d3122599527438dc",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/lion2.png",
+      "bytes": 2838,
+      "sha256": "fb79bc8fc8b271e09b411dd88645731ea8ffeac268562f03b1f93520244e44de",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/lion3.png",
+      "bytes": 2825,
+      "sha256": "66e3986afa0bd2f775e22f212e0b78a962ba25a247d958a7b8c8860215f74dfa",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/monkey.png",
+      "bytes": 4697,
+      "sha256": "9d216cf5c5a23160134b0db059bdea8ac1256cf7b0cc9afa02132bb0853cc802",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/monkey0.png",
+      "bytes": 26739,
+      "sha256": "7878a37f534d4cf2ec08d3742ffc9c7377af577fa3ce9a3585b62b5ed640dd54",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/monkey1.png",
+      "bytes": 27213,
+      "sha256": "ec6238c65de9eaa9f20f3591331900ad65046be520524e973d0b8a13c0ff7d4f",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/monkey2.png",
+      "bytes": 25324,
+      "sha256": "45842f6cab108af23c4e6c78df73cb8e0ebbdc369daeac241784275b915b25f3",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/monkey3.png",
+      "bytes": 26227,
+      "sha256": "9074c05d0f34cebab00da67fa75c0824cee0f60d817164dc8e989a7ff384bce1",
+      "source": "v0.2 generated NPC sprite atlas; chroma-key, crop and component cleanup"
+    },
+    {
+      "path": "assets/sprites/penguin0.png",
+      "bytes": 2172,
+      "sha256": "03e4a47727d0fd1ede6b4123e60f5fcf0056a06b8daad3e4963ae4bb2854678b",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/penguin1.png",
+      "bytes": 2058,
+      "sha256": "5e6730fbeec97dfcd01cab50dbfb7cec932141f7a7a6b3b23d1273da9eca703e",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/penguin2.png",
+      "bytes": 1932,
+      "sha256": "ff97704c8265f6b6423b5d3bb4e797cbb3590d62649cd7a7fedee5924684e0d1",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/penguin3.png",
+      "bytes": 2053,
+      "sha256": "80c7ace09965c254282dc86171ef6deeab88aafaf401610f94c12f5c0f5fa2fc",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/platform.png",
+      "bytes": 3728,
+      "sha256": "d892167632ab9ca2defbb07d44833dc1e3fea2552a3224f7d1e65c9e9090da22",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/portal.png",
+      "bytes": 3714,
+      "sha256": "bd37dbf7ce2b92821596500cae3fa253e777e670ddbbf2db16b6008c7930c261",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/puff.png",
+      "bytes": 2894,
+      "sha256": "976623f4c64455a2ee69b4a75609f2b96ca92c5c34d83b7b1ac854b0fa3f1792",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/redstar.png",
+      "bytes": 1934,
+      "sha256": "a93152b42984c45ecf7b240f0594ff7a8058476426a08ee211ac22b75447f837",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/ring.png",
+      "bytes": 6504,
+      "sha256": "c2a8a4ffd795b59b595c525602ce0f837a13bc04f3781d6c0243bf5eaff9ea76",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/seal0.png",
+      "bytes": 2466,
+      "sha256": "483e629ca83fe5405d21b8df3989a1533a20bc143e0a7dc9236a4ef05724a798",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/seal1.png",
+      "bytes": 2533,
+      "sha256": "250d34291e1edcf2caaae9f6fddcf7485ee152550ed09589a65cff389562c87c",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/seal2.png",
+      "bytes": 2483,
+      "sha256": "bd4b0192c21079ae3c6e41705668e57c8ccd6c129788a8e143a8415ffffa4bec",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/seal3.png",
+      "bytes": 2430,
+      "sha256": "199c74cc2fc1ae23b81b65fc7eee9915475130c4988b23096feb5a8c69a422f0",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/shield.png",
+      "bytes": 2123,
+      "sha256": "86f607210d4d2b90ea137daed0e7dc75c35225695600eff0ca07d68074c3033c",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/sign.png",
+      "bytes": 4547,
+      "sha256": "e4b6d62d7a7b31de91912ae5121e6adee4658c0a345b04b3da9726de5d7a0625",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/spark.png",
+      "bytes": 2634,
+      "sha256": "705a0daa6fa74cbd1fad7f4a05f18ec222797a23d3a3ec65eefa6a19211f3a59",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/spikes.png",
+      "bytes": 3872,
+      "sha256": "9b02b96da15a5b95ee3cdd78566abe4818b3bf473bbf12aff8b27b7121f66c14",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/spring.png",
+      "bytes": 6620,
+      "sha256": "4bb7ca31af8da2fc8f4e58caf2d9c8c43c0470e1bfc0f1af3f6c3c4e88f1c043",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/star.png",
+      "bytes": 2114,
+      "sha256": "61b2b50f296f272698ece2992fded48d251366b02090d96d9d9828bbe00c4206",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/sprites/wood.png",
+      "bytes": 4449,
+      "sha256": "301f06ce5f51214dd9b3a905f0c0ae3cc675003b6c8dd11b02684f342c8c3e00",
+      "source": "reused SirkUstasi v0.1"
+    },
+    {
+      "path": "assets/ui/logo.jpg",
+      "bytes": 67288,
+      "sha256": "57c240d441fb14c8429774c1afacee907548f79d93dc1363d17661ae94e3f507",
+      "source": "reused SirkUstasi v0.1"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "0.2",
+  "status": "tested development build, not final art release",
+  "worlds": 8,
+  "levels": 80,
+  "unique_module_sequences": 80,
+  "mechanics": 12,
+  "modes": [
+    "adventure",
+    "free",
+    "education",
+    "endless",
+    "two",
+    "custom"
+  ],
+  "hero_frames": 16,
+  "animal_and_clown_animation_frames": 36,
+  "new_npc_frames": 16,
+  "sprites": 78,
+  "audio": 13,
+  "backgrounds": 8,
+  "sources": {
+    "reused": "Existing SirkUstasi v0.1 assets",
+    "library_search": "Prior game design reference images and text found; no verified compatible ready sprite package found",
+    "new": "Generated 4x4 NPC atlas; 2 local synthesized WAV effects"
+  },
+  "remaining": [
+    "Clean, independently generated high-resolution backgrounds for all 8 worlds",
+    "Expanded individually generated animation sequences and environmental effects",
+    "Live Nirvana API connection and actual device/WebOS QA",
+    "Human playtest, full reference fidelity; original trapeze/ride/cannon mechanics not implemented"
+  ]
+}
