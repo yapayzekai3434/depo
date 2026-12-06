@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "incoming": {
+    "type": "NIRVANA_QUESTIONS",
+    "questions": [
+      {
+        "text": "2 + 3 = ?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "outgoing": {
+    "source": "sirk-ustasi",
+    "version": "0.2",
+    "types": [
+      "ready",
+      "start",
+      "answer",
+      "result"
+    ]
+  },
+  "origin_config": "Set window.SIRK_NIRVANA_ORIGIN before game.js to the parent origin in deployment.",
+  "status": "local iframe tested; live server not connected"
+}

@@ -1,0 +1,48 @@
+{
+  "pass": true,
+  "before": {
+    "state": "play",
+    "mode": "adventure",
+    "levelId": 1,
+    "players": [
+      {
+        "x": 45,
+        "y": 322,
+        "score": 0,
+        "life": 3,
+        "ground": true,
+        "stars": 0
+      }
+    ]
+  },
+  "move": {
+    "state": "play",
+    "mode": "adventure",
+    "levelId": 1,
+    "players": [
+      {
+        "x": 171.4082439121436,
+        "y": 322,
+        "score": 0,
+        "life": 3,
+        "ground": true,
+        "stars": 0
+      }
+    ]
+  },
+  "jump": {
+    "state": "play",
+    "mode": "adventure",
+    "levelId": 1,
+    "players": [
+      {
+        "x": 192.6532696815555,
+        "y": 253.62753959999998,
+        "score": 0,
+        "life": 3,
+        "ground": false,
+        "stars": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "normal_controls": {
+    "pass": true,
+    "before": {
+      "state": "play",
+      "mode": "adventure",
+      "levelId": 1,
+      "players": [
+        {
+          "x": 45,
+          "y": 322,
+          "score": 0,
+          "life": 3,
+          "ground": true,
+          "stars": 0
+        }
+      ]
+    },
+    "move": {
+      "state": "play",
+      "mode": "adventure",
+      "levelId": 1,
+      "players": [
+        {
+          "x": 171.4082439121436,
+          "y": 322,
+          "score": 0,
+          "life": 3,
+          "ground": true,
+          "stars": 0
+        }
+      ]
+    },
+    "jump": {
+      "state": "play",
+      "mode": "adventure",
+      "levelId": 1,
+      "players": [
+        {
+          "x": 192.6532696815555,
+          "y": 253.62753959999998,
+          "score": 0,
+          "life": 3,
+          "ground": false,
+          "stars": 0
+        }
+      ]
+    }
+  },
+  "pause": true,
+  "free_level80": true,
+  "dual_player_motion": true,
+  "editor_saved": true,
+  "editor_play": true,
+  "endless_play": true,
+  "mobile_layout": true,
+  "bridge_question": {
+    "pass": true
+  },
+  "wrong_retry": true,
+  "correct_resume": true,
+  "bridge_events": {
+    "ready": true,
+    "start": true,
+    "answer_count": 2
+  },
+  "page_errors": []
+}
